@@ -1,0 +1,3 @@
+Video này là phần thứ hai của loạt video hướng dẫn kỹ thuật Pickleball cơ bản kéo dài 3 ngày. Trong video này, người hướng dẫn tập trung vào kỹ thuật volley, một kỹ thuật cơ bản quan trọng trong Pickleball. Người hướng dẫn giải thích tầm quan trọng của việc giữ khoảng cách đúng với lưới và cách di chuyển chân đúng cách. Họ cũng nhấn mạnh tầm quan trọng của việc giữ thẳng thân người và cách tiếp xúc với bóng bằng vợt. Cuối cùng, người hướng dẫn giới thiệu một số bài tập để giúp người mới bắt đầu cải thiện kỹ thuật volley của họ.
+
+Nguồn: [https://www.youtube.com/watch?v=WatWDFoWitk&t=2s](https://www.youtube.com/watch?v=WatWDFoWitk&t=2s)
